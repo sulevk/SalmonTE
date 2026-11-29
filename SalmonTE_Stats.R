@@ -92,6 +92,7 @@ do.summary <- function(dat) {
       geom_hline(yintercept = 0, color='red') +
       xlab(group) + ylab(dat$y.name) + theme_minimal() + 
       theme(text = element_text(size = 18)) +
+      theme(axis.text.x=element_text(angle=90, hjust=1.0, vjust=0.5)) +
       theme(legend.position = "none")
     return(list(table = tb, figure = fig))
   }
@@ -113,7 +114,7 @@ draw.MAplot <- function(dat) {
     scale_x_log10(breaks = trans_breaks("log10", function(x) 10^x),
                   labels = trans_format("log10", math_format(10^.x)) ) +
     theme(legend.position = "none", text = element_text(size = 18))  + theme_minimal())
-}
+    }
 
 SalmonTE <- function(count, col_data, annotation,
                      analysis,
