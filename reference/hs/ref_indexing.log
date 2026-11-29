@@ -1,0 +1,33 @@
+[2026-07-01 21:21:36.382] [puff::index::jointLog] [info] Running fixFasta
+[2026-07-01 21:21:36.402] [puff::index::jointLog] [error] In FixFasta, two references with the same name but different sequences: MLT1B. We require that all input records have a unique name up to the first whitespace (or user-provided separator) character.
+[2026-07-01 21:21:49.844] [puff::index::jointLog] [info] Running fixFasta
+[2026-07-01 21:21:49.860] [puff::index::jointLog] [info] Replaced 7,342 non-ATCG nucleotides
+[2026-07-01 21:21:49.860] [puff::index::jointLog] [info] Clipped poly-A tails from 24 transcripts
+[2026-07-01 21:21:49.862] [puff::index::jointLog] [info] Filter size not provided; estimating from number of distinct k-mers
+[2026-07-01 21:21:49.873] [puff::index::jointLog] [info] ntHll estimated 758765 distinct k-mers, setting filter size to 2^24
+[2026-07-01 21:21:50.013] [puff::index::jointLog] [info] Starting the Pufferfish indexing by reading the GFA binary file.
+[2026-07-01 21:21:50.013] [puff::index::jointLog] [info] Setting the index/BinaryGfa directory reference/hs
+[2026-07-01 21:21:50.014] [puff::index::jointLog] [info] Done wrapping the rank vector with a rank9sel structure.
+[2026-07-01 21:21:50.014] [puff::index::jointLog] [info] contig count for validation: 6,193
+[2026-07-01 21:21:50.014] [puff::index::jointLog] [info] Total # of Contigs : 6,193
+[2026-07-01 21:21:50.014] [puff::index::jointLog] [info] Total # of numerical Contigs : 6,193
+[2026-07-01 21:21:50.014] [puff::index::jointLog] [info] Total # of contig vec entries: 13,013
+[2026-07-01 21:21:50.014] [puff::index::jointLog] [info] bits per offset entry 14
+[2026-07-01 21:21:50.014] [puff::index::jointLog] [info] Done constructing the contig vector. 6194
+[2026-07-01 21:21:50.015] [puff::index::jointLog] [info] # segments = 6,193
+[2026-07-01 21:21:50.015] [puff::index::jointLog] [info] total length = 984,913
+[2026-07-01 21:21:50.015] [puff::index::jointLog] [info] Reading the reference files ...
+[2026-07-01 21:21:50.019] [puff::index::jointLog] [info] positional integer width = 20
+[2026-07-01 21:21:50.019] [puff::index::jointLog] [info] seqSize = 984,913
+[2026-07-01 21:21:50.019] [puff::index::jointLog] [info] rankSize = 984,913
+[2026-07-01 21:21:50.019] [puff::index::jointLog] [info] edgeVecSize = 0
+[2026-07-01 21:21:50.019] [puff::index::jointLog] [info] num keys = 799,123
+[2026-07-01 21:21:50.036] [puff::index::jointLog] [info] mphf size = 0.49984 MB
+[2026-07-01 21:21:50.037] [puff::index::jointLog] [info] chunk size = 246,229
+[2026-07-01 21:21:50.037] [puff::index::jointLog] [info] chunk 0 = [0, 246,229)
+[2026-07-01 21:21:50.037] [puff::index::jointLog] [info] chunk 1 = [246,229, 492,458)
+[2026-07-01 21:21:50.037] [puff::index::jointLog] [info] chunk 2 = [492,458, 738,687)
+[2026-07-01 21:21:50.037] [puff::index::jointLog] [info] chunk 3 = [738,687, 984,883)
+[2026-07-01 21:21:50.047] [puff::index::jointLog] [info] finished populating pos vector
+[2026-07-01 21:21:50.047] [puff::index::jointLog] [info] writing index components
+[2026-07-01 21:21:50.049] [puff::index::jointLog] [info] finished writing dense pufferfish index

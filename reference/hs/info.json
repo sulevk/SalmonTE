@@ -1,0 +1,22 @@
+{
+    "index_version": 4,
+    "reference_gfa": [
+        "reference/hs"
+    ],
+    "sampling_type": "dense",
+    "k": 31,
+    "num_kmers": 799123,
+    "num_contigs": 6193,
+    "seq_length": 984913,
+    "have_ref_seq": true,
+    "have_edge_vec": false,
+    "SeqHash": "f6a6d15fe50b9be1fc5e920547272e5160c3f41c7beefe867db367abd04d6396",
+    "NameHash": "3081dbfc8aa00cea1b5f89379933ea7fa0a2120f86e26eaba9aa3ab8cfc09de3",
+    "SeqHash512": "8993363309e477d9eabffbb8add67427328ad430e6e034b12c1410ab8113f518b4f2c2a9ac767a24b1d3c21b822fb44a58713e2b41d9d89d6e1583110d1dab8e",
+    "NameHash512": "234a0e056aa30dcd7810a2e03c6d86b55f868dc0515f0468766d76b92a0c94b09c7ea2dc710c256de445d5e8ee02d6a36a7f180ad827b0f55eb3c426a6c50e7b",
+    "DecoySeqHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "DecoyNameHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "num_decoys": 0,
+    "first_decoy_index": 18446744073709551615,
+    "keep_duplicates": false
+}
